@@ -1,0 +1,82 @@
+{
+  "log": [
+    {
+      "t": "12:30:39",
+      "msg": "connected, battery=100%"
+    },
+    {
+      "t": "12:30:39",
+      "msg": "video stream started, warming up..."
+    },
+    {
+      "t": "12:30:41",
+      "msg": "takeoff to 0.6 m"
+    },
+    {
+      "t": "12:30:44",
+      "msg": "airborne, pos=(0.0, 2.0, 94.0)"
+    },
+    {
+      "t": "12:30:47",
+      "msg": "hover done, pos=(1.0, -1.0, 98.0)"
+    },
+    {
+      "t": "12:30:47",
+      "msg": "camera down to 90 deg"
+    },
+    {
+      "t": "12:30:49",
+      "msg": "searching: flying forward, watching for S (id 0)..."
+    },
+    {
+      "t": "12:30:56",
+      "msg": "S MARKER detected! t=7.2s center=[760.   149.75] area=13511 -> STOPPING"
+    },
+    {
+      "t": "12:30:57",
+      "msg": "hover 1 s on target"
+    },
+    {
+      "t": "12:30:58",
+      "msg": "rotating 360 deg..."
+    },
+    {
+      "t": "12:31:05",
+      "msg": "rotate result: 255"
+    },
+    {
+      "t": "12:31:05",
+      "msg": "after turn: yaw=5.1 pos=(3.0, 134.0, 100.0)"
+    },
+    {
+      "t": "12:31:05",
+      "msg": "motion stopped. found=True pos=(3.0, 134.0, 100.0) elapsed=16.3s"
+    },
+    {
+      "t": "12:31:05",
+      "msg": "hover 5 s"
+    },
+    {
+      "t": "12:31:10",
+      "msg": "landed sequence; pos=(3.0, 135.0, -2.0)"
+    },
+    {
+      "t": "12:31:10",
+      "msg": "landing"
+    },
+    {
+      "t": "12:31:12",
+      "msg": "landed, pos=(0.0, 0.0, 0.0), battery=93%"
+    }
+  ],
+  "found": true,
+  "marker": {
+    "center": [
+      760.0,
+      149.75
+    ],
+    "area": 13511.0
+  },
+  "frames_processed": 218,
+  "search_s": 24.0
+}

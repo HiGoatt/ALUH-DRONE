@@ -1,0 +1,147 @@
+{
+  "protocol_version": "4.0",
+  "group_id": "G001",
+  "attempt_id": "G001-P001",
+  "attempt_no": 1,
+  "mode": "PRACTICE",
+  "state": "ARMED",
+  "marker_type": "ARUCO",
+  "marker_dictionary": "DICT_4X4_50",
+  "station_markers": {
+    "S": 0,
+    "B1": 10,
+    "B2": 11,
+    "B3": 12
+  },
+  "map_version": "MAP-V1",
+  "waypoints": {
+    "S": {
+      "x_m": 0.5,
+      "y_m": 2.35
+    },
+    "A": {
+      "x_m": 2.35,
+      "y_m": 2.35
+    },
+    "LT": {
+      "x_m": 2.35,
+      "y_m": 1.0
+    },
+    "LM": {
+      "x_m": 4.2,
+      "y_m": 1.0
+    },
+    "C": {
+      "x_m": 4.2,
+      "y_m": 2.35
+    },
+    "LB": {
+      "x_m": 2.35,
+      "y_m": 3.7
+    },
+    "RB": {
+      "x_m": 4.2,
+      "y_m": 3.7
+    },
+    "B1": {
+      "x_m": 6.3,
+      "y_m": 1.0
+    },
+    "B2": {
+      "x_m": 6.3,
+      "y_m": 2.35
+    },
+    "B3": {
+      "x_m": 6.3,
+      "y_m": 3.7
+    }
+  },
+  "edges": [
+    {
+      "edge_id": "E01",
+      "from": "S",
+      "to": "A",
+      "distance_m": 1.85
+    },
+    {
+      "edge_id": "E02",
+      "from": "A",
+      "to": "LT",
+      "distance_m": 1.35
+    },
+    {
+      "edge_id": "E03",
+      "from": "LT",
+      "to": "LM",
+      "distance_m": 1.85
+    },
+    {
+      "edge_id": "E04",
+      "from": "LM",
+      "to": "B1",
+      "distance_m": 2.1
+    },
+    {
+      "edge_id": "E05",
+      "from": "LM",
+      "to": "C",
+      "distance_m": 1.35
+    },
+    {
+      "edge_id": "E06",
+      "from": "A",
+      "to": "C",
+      "distance_m": 1.85
+    },
+    {
+      "edge_id": "E07",
+      "from": "C",
+      "to": "B2",
+      "distance_m": 2.1
+    },
+    {
+      "edge_id": "E08",
+      "from": "B1",
+      "to": "B2",
+      "distance_m": 1.35
+    },
+    {
+      "edge_id": "E09",
+      "from": "B2",
+      "to": "B3",
+      "distance_m": 1.35
+    },
+    {
+      "edge_id": "E10",
+      "from": "A",
+      "to": "LB",
+      "distance_m": 1.35
+    },
+    {
+      "edge_id": "E11",
+      "from": "LB",
+      "to": "RB",
+      "distance_m": 1.85
+    },
+    {
+      "edge_id": "E12",
+      "from": "RB",
+      "to": "B3",
+      "distance_m": 2.1
+    },
+    {
+      "edge_id": "E13",
+      "from": "C",
+      "to": "RB",
+      "distance_m": 1.35
+    }
+  ],
+  "flight_settings": {
+    "target_hover_height_m": 0.8,
+    "safe_test_height_min_m": 0.6,
+    "safe_test_height_max_m": 1.0,
+    "note": "ILLUSTRATIVE until supervised lab verification"
+  },
+  "event_endpoint": "/api/v1/events",
+  "note": "No hidden object, table slot, bin mapping or closed edges are released at this stage."
+}

@@ -1,0 +1,44 @@
+{
+  "log": [
+    {
+      "t": "13:29:33",
+      "msg": "connected, battery=98%"
+    },
+    {
+      "t": "13:29:36",
+      "msg": "takeoff 0.8 m"
+    },
+    {
+      "t": "13:29:43",
+      "msg": "airborne pos=(-1.0, -1.0, 100.0)"
+    },
+    {
+      "t": "13:29:45",
+      "msg": "S marker: FOUND area=12323 \u2014 continuing (no server)"
+    },
+    {
+      "t": "13:29:51",
+      "msg": "arrived A (timed 5.7s), pos=(76.0, 60.0, 100.0)"
+    },
+    {
+      "t": "13:30:03",
+      "msg": "object scan done (no object expected)"
+    },
+    {
+      "t": "13:30:03",
+      "msg": "cam cmd: required argument is not an integer"
+    },
+    {
+      "t": "13:30:09",
+      "msg": "60-deg scan: S not seen"
+    },
+    {
+      "t": "13:30:09",
+      "msg": "landing"
+    },
+    {
+      "t": "13:30:19",
+      "msg": "landed pos=(0.0, 0.0, 0.0) battery=92%"
+    }
+  ]
+}

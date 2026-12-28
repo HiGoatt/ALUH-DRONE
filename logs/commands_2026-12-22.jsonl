@@ -1,0 +1,1 @@
+{"timestamp":"2026-12-22T23:50:06.436115","method":"connect","args":{"ip":"192.168.100.1","timeout":5.0},"exception":{"type":"DroneConnectionError","message":"Failed to connect to drone at 192.168.100.1"},"success":false,"elapsed_sec":3.0017}

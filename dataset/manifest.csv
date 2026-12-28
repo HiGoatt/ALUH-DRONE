@@ -1,0 +1,19 @@
+filename,object_id,material,shape_family,session,view,lighting,distance_m,source,notes
+,,,cylinder,,,,,,,,,OFFICIAL ID: P01 PLASTIC cylinder - transparent plastic jar
+,,,box,,,,,,,,,OFFICIAL ID: P02 PLASTIC box - plastic lunch container
+,,,tray,,,,,,,,,OFFICIAL ID: P03 PLASTIC tray - black PET food tray
+,,,cylinder,,,,,,,,,OFFICIAL ID: M01 METAL cylinder - stainless steel round tin
+,,,box,,,,,,,,,OFFICIAL ID: M02 METAL box - stainless lunchbox
+,,,tray,,,,,,,,,OFFICIAL ID: M03 METAL tray - aluminium foil tray
+,,,cylinder,,,,,,,,,OFFICIAL ID: R01 PAPER cylinder - kraft paper tube
+,,,box,,,,,,,,,OFFICIAL ID: R02 PAPER box - kraft paper lunch box
+,,,tray,,,,,,,,,OFFICIAL ID: R03 PAPER tray - kraft paper tray
+seeds_brief/PLASTIC/P01.png,P01,PLASTIC,cylinder,brief_seed,print,printed,na,brief_v6_illustration,ILLUSTRATIVE ONLY - not training data
+seeds_brief/PLASTIC/P02.png,P02,PLASTIC,box,brief_seed,print,printed,na,brief_v6_illustration,ILLUSTRATIVE ONLY - not training data
+seeds_brief/PLASTIC/P03.png,P03,PLASTIC,tray,brief_seed,print,printed,na,brief_v6_illustration,ILLUSTRATIVE ONLY - not training data
+seeds_brief/METAL/M01.png,M01,METAL,cylinder,brief_seed,print,printed,na,brief_v6_illustration,ILLUSTRATIVE ONLY - not training data
+seeds_brief/METAL/M02.png,M02,METAL,box,brief_seed,print,printed,na,brief_v6_illustration,ILLUSTRATIVE ONLY - not training data
+seeds_brief/METAL/M03.png,M03,METAL,tray,brief_seed,print,printed,na,brief_v6_illustration,ILLUSTRATIVE ONLY - not training data
+seeds_brief/PAPER/R01.png,R01,PAPER,cylinder,brief_seed,print,printed,na,brief_v6_illustration,ILLUSTRATIVE ONLY - not training data
+seeds_brief/PAPER/R02.png,R02,PAPER,box,brief_seed,print,printed,na,brief_v6_illustration,ILLUSTRATIVE ONLY - not training data
+seeds_brief/PAPER/R03.png,R03,PAPER,tray,brief_seed,print,printed,na,brief_v6_illustration,ILLUSTRATIVE ONLY - not training data
